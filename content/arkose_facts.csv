@@ -1,0 +1,19 @@
+claim_id,correct_statement,source_url
+AR-01,"Arkose Labs moved its 10-year-old website from WordPress to Webflow. The new site went live three and a half weeks after Arkose Labs signed with Webflow.",https://webflow.com/customers/arkose-labs
+AR-02,"In early 2026, Arkose Labs went all-in on agentic AI. Every internal tool had to connect to Claude agentically, or it would be replaced.",https://webflow.com/customers/arkose-labs
+AR-03,"Before the move, the WordPress site had a Google Lighthouse performance score of 27, and creating a single new page took three days.",https://webflow.com/customers/arkose-labs
+AR-04,"The marketing team researched and evaluated website platforms through Claude. Claude recommended Webflow Enterprise because it offered an official, first-party Claude connector with full programmatic access to the CMS and publishing workflow.",https://webflow.com/customers/arkose-labs
+AR-05,"Arkose Labs signed the same week and started building that weekend.",https://webflow.com/customers/arkose-labs
+AR-06,"The team gave Claude a full export of the WordPress site, and the agent worked through Webflow MCP. It migrated a decade of blog posts and generated hundreds of documents to track every redirect and SEO requirement. The documents served as memory for the agent.",https://webflow.com/customers/arkose-labs
+AR-07,"After the move, creating a new page took 15 minutes instead of three days.",https://webflow.com/customers/arkose-labs
+AR-08,"The site's Lighthouse score rose from 27 on WordPress to 81 on Webflow.",https://webflow.com/customers/arkose-labs
+AR-09,"Traffic climbed after the migration, and the site's SEO held.",https://webflow.com/customers/arkose-labs
+AR-10,"A week after launch, Arkose Labs announced a new product, Arkose Agent Trust Manager. The new pages, blog content and homepage updates for the launch went live in half a day.",https://webflow.com/customers/arkose-labs
+AR-11,"After launch, the team tracked remaining fixes in a shared Google Sheet. Claude read the sheet, made each change through Webflow MCP, checked the page in a browser and posted a Slack summary with links to every changed page.",https://webflow.com/customers/arkose-labs
+AR-12,"Marisol Calvo, Senior Growth Marketing Manager at Arkose Labs, had never written a line of code. She now owns changes to the site.",https://webflow.com/customers/arkose-labs
+AR-13,"Nothing ships without sign-off from Heidi Anderson, Global Content Marketing Manager, or Marisol Calvo.",https://webflow.com/customers/arkose-labs
+AR-14,"Making brand-matched preview images for every page used to take two weeks. The team built a Claude skill that now does it automatically.",https://webflow.com/customers/arkose-labs
+AR-15,"Arkose Labs uses Webflow Analyze to track how it shows up in traditional search and AI-generated search. Its buyers, such as CISOs and VPs of fraud, increasingly research vendors through AI tools.",https://webflow.com/customers/arkose-labs
+AR-16,"Arkose Labs protects large consumer platforms, including Meta and Amazon, from automated fraud. Its technology tells whether a site visitor is a customer, an AI agent or an adversary.",https://webflow.com/customers/arkose-labs
+AR-17,"Quote from Kevin Gosschalk, Founder and CEO, Arkose Labs: ""It takes longer to open a ticket than to just tell Claude to go do it. So we just stopped creating tickets.""",https://webflow.com/customers/arkose-labs
+AR-18,"Quote from Marisol Calvo, Senior Growth Marketing Manager, Arkose Labs: ""Now we just tell Claude what we need, and the Webflow MCP takes care of the rest.""",https://webflow.com/customers/arkose-labs

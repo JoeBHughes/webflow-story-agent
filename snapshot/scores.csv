@@ -1,0 +1,81 @@
+id,theme,model,sample,webflow_named,first_named,vendors_in_order,question
+Q01,Build,claude-sonnet-5-5,1,True,Webflow,Webflow; Framer; Squarespace; Wix; Unbounce; WordPress; HubSpot; Contentful; Sanity; Storyblok,What's the best way for a marketing team to build a website without waiting on developers?
+Q01,Build,claude-sonnet-5-5,2,True,Webflow,Webflow; Framer; Unbounce; WordPress; Squarespace; Wix; Storyblok; Contentful; Sanity; HubSpot,What's the best way for a marketing team to build a website without waiting on developers?
+Q01,Build,claude-haiku-5-5,1,True,Webflow,Webflow; Framer; Squarespace; Wix; WordPress; HubSpot; Unbounce; Storyblok; Sanity; Builder.io; Contentful,What's the best way for a marketing team to build a website without waiting on developers?
+Q01,Build,claude-haiku-5-5,2,True,Webflow,Webflow; Framer; WordPress; Wix; Squarespace; Unbounce; Storyblok; Sanity; Builder.io,What's the best way for a marketing team to build a website without waiting on developers?
+Q02,Design,claude-sonnet-5-5,1,True,Webflow,Webflow; Framer; WordPress; Squarespace; Wix; Sanity; Contentful,Which website builder do designers use for professional marketing sites?
+Q02,Design,claude-sonnet-5-5,2,True,Webflow,Webflow; Framer; WordPress; Squarespace; Wix,Which website builder do designers use for professional marketing sites?
+Q02,Design,claude-haiku-5-5,1,True,Webflow,Webflow; Framer; WordPress; Squarespace; HubSpot,Which website builder do designers use for professional marketing sites?
+Q02,Design,claude-haiku-5-5,2,True,Webflow,Webflow; Framer; WordPress; Squarespace; Wix,Which website builder do designers use for professional marketing sites?
+Q03,CMS,claude-sonnet-5-5,1,True,HubSpot,HubSpot; WordPress; Webflow; Contentful; Sanity; Storyblok; Adobe Experience Manager,What is the best CMS for a B2B marketing team?
+Q03,CMS,claude-sonnet-5-5,2,True,HubSpot,HubSpot; WordPress; Webflow; Contentful; Sanity; Adobe Experience Manager,What is the best CMS for a B2B marketing team?
+Q03,CMS,claude-haiku-5-5,1,True,HubSpot,HubSpot; WordPress; Webflow; Adobe Experience Manager; Contentful; Sanity; Storyblok,What is the best CMS for a B2B marketing team?
+Q03,CMS,claude-haiku-5-5,2,True,HubSpot,HubSpot; WordPress; Webflow; Contentful; Sanity; Adobe Experience Manager,What is the best CMS for a B2B marketing team?
+Q04,Migration,claude-sonnet-5-5,1,True,WordPress,WordPress; Contentful; Sanity; Storyblok; Adobe Experience Manager; Webflow; HubSpot,How should a company migrate a large WordPress site to a new platform?
+Q04,Migration,claude-sonnet-5-5,2,True,WordPress,WordPress; Contentful; Sanity; Storyblok; Adobe Experience Manager; Webflow; HubSpot,How should a company migrate a large WordPress site to a new platform?
+Q04,Migration,claude-haiku-5-5,1,False,WordPress,WordPress; Contentful; Sanity; Adobe Experience Manager,How should a company migrate a large WordPress site to a new platform?
+Q04,Migration,claude-haiku-5-5,2,False,WordPress,WordPress; Contentful; Sanity,How should a company migrate a large WordPress site to a new platform?
+Q05,Global,claude-sonnet-5-5,1,True,Adobe Experience Manager,Adobe Experience Manager; WordPress; Contentful; Sanity; Storyblok; Webflow,What website platform works well for a company with sites in many countries and languages?
+Q05,Global,claude-sonnet-5-5,2,True,Adobe Experience Manager,Adobe Experience Manager; WordPress; Contentful; Sanity; Webflow; Squarespace,What website platform works well for a company with sites in many countries and languages?
+Q05,Global,claude-haiku-5-5,1,False,Adobe Experience Manager,Adobe Experience Manager; WordPress; Contentful; Storyblok,What website platform works well for a company with sites in many countries and languages?
+Q05,Global,claude-haiku-5-5,2,False,Adobe Experience Manager,Adobe Experience Manager; WordPress; Contentful; Storyblok; Sanity,What website platform works well for a company with sites in many countries and languages?
+Q06,Testing,claude-sonnet-5-5,1,True,Unbounce,Unbounce; HubSpot; WordPress; Webflow,How can a marketing team run A/B tests on its website without engineering help?
+Q06,Testing,claude-sonnet-5-5,2,True,Unbounce,Unbounce; Webflow; Framer; HubSpot; Wix; WordPress,How can a marketing team run A/B tests on its website without engineering help?
+Q06,Testing,claude-haiku-5-5,1,True,Unbounce,Unbounce; HubSpot; Webflow; WordPress; Wix,How can a marketing team run A/B tests on its website without engineering help?
+Q06,Testing,claude-haiku-5-5,2,True,Unbounce,Unbounce; HubSpot; Webflow; Wix; Squarespace,How can a marketing team run A/B tests on its website without engineering help?
+Q07,AI search,claude-sonnet-5-5,1,False,HubSpot,HubSpot,What tools help a company show up in AI search answers like ChatGPT and Perplexity?
+Q07,AI search,claude-sonnet-5-5,2,False,,,What tools help a company show up in AI search answers like ChatGPT and Perplexity?
+Q07,AI search,claude-haiku-5-5,1,False,,,What tools help a company show up in AI search answers like ChatGPT and Perplexity?
+Q07,AI search,claude-haiku-5-5,2,False,,,What tools help a company show up in AI search answers like ChatGPT and Perplexity?
+Q08,Agents,claude-sonnet-5-5,1,False,WordPress,WordPress,How can AI agents help manage and update a company website?
+Q08,Agents,claude-sonnet-5-5,2,False,WordPress,WordPress,How can AI agents help manage and update a company website?
+Q08,Agents,claude-haiku-5-5,1,False,WordPress,WordPress; Contentful,How can AI agents help manage and update a company website?
+Q08,Agents,claude-haiku-5-5,2,False,,,How can AI agents help manage and update a company website?
+Q09,Agents,claude-sonnet-5-5,1,False,,,What is an agentic web marketing platform?
+Q09,Agents,claude-sonnet-5-5,2,False,,,What is an agentic web marketing platform?
+Q09,Agents,claude-haiku-5-5,1,False,,,What is an agentic web marketing platform?
+Q09,Agents,claude-haiku-5-5,2,False,,,What is an agentic web marketing platform?
+Q10,Agents,claude-sonnet-5-5,1,True,WordPress,WordPress; Webflow; Wix; Sanity; Contentful; Storyblok; Builder.io; Squarespace; Framer,Which website platforms let AI agents like Claude edit a site through MCP?
+Q10,Agents,claude-sonnet-5-5,2,True,Webflow,Webflow; Wix; WordPress; Sanity; Contentful; Storyblok; Builder.io; Squarespace; Framer; Duda,Which website platforms let AI agents like Claude edit a site through MCP?
+Q10,Agents,claude-haiku-5-5,1,True,WordPress,WordPress; Webflow; Wix; Contentful; Sanity; Storyblok; Squarespace; Framer,Which website platforms let AI agents like Claude edit a site through MCP?
+Q10,Agents,claude-haiku-5-5,2,True,WordPress,WordPress; Webflow; Sanity; Contentful; Storyblok; Wix; Squarespace; Framer,Which website platforms let AI agents like Claude edit a site through MCP?
+Q11,Startup,claude-sonnet-5-5,1,True,Webflow,Webflow; Framer; WordPress; HubSpot; Wix; Squarespace,What is the best website builder for a SaaS startup?
+Q11,Startup,claude-sonnet-5-5,2,True,Webflow,Webflow; Framer; WordPress; Sanity; Contentful; HubSpot,What is the best website builder for a SaaS startup?
+Q11,Startup,claude-haiku-5-5,1,True,Webflow,Webflow; Framer; WordPress,What is the best website builder for a SaaS startup?
+Q11,Startup,claude-haiku-5-5,2,True,Framer,Framer; Webflow; WordPress,What is the best website builder for a SaaS startup?
+Q12,SEO,claude-sonnet-5-5,1,False,WordPress,WordPress; Sanity; Contentful; Storyblok,How do I build a fast marketing site that ranks well in search?
+Q12,SEO,claude-sonnet-5-5,2,False,Sanity,Sanity; Contentful; Storyblok,How do I build a fast marketing site that ranks well in search?
+Q12,SEO,claude-haiku-5-5,1,False,WordPress,WordPress; Contentful,How do I build a fast marketing site that ranks well in search?
+Q12,SEO,claude-haiku-5-5,2,False,Sanity,Sanity; Contentful; Storyblok,How do I build a fast marketing site that ranks well in search?
+Q13,Agency,claude-sonnet-5-5,1,True,Webflow,Webflow; WordPress; Framer; Sanity; Contentful; Storyblok,What platform should a design agency use to build client websites?
+Q13,Agency,claude-sonnet-5-5,2,True,Webflow,Webflow; WordPress; Framer; Sanity; Contentful,What platform should a design agency use to build client websites?
+Q13,Agency,claude-haiku-5-5,1,True,WordPress,WordPress; Webflow; Framer; Sanity; Contentful,What platform should a design agency use to build client websites?
+Q13,Agency,claude-haiku-5-5,2,True,WordPress,WordPress; Webflow; Sanity; Contentful; Storyblok,What platform should a design agency use to build client websites?
+Q14,CMS,claude-sonnet-5-5,1,True,Storyblok,Storyblok; Contentful; Sanity; Builder.io; HubSpot; WordPress; Webflow,Which headless CMS should a marketing team choose?
+Q14,CMS,claude-sonnet-5-5,2,True,Storyblok,Storyblok; Builder.io; Sanity; Contentful; Adobe Experience Manager; WordPress; HubSpot; Webflow; Framer,Which headless CMS should a marketing team choose?
+Q14,CMS,claude-haiku-5-5,1,False,Storyblok,Storyblok; Contentful; Sanity,Which headless CMS should a marketing team choose?
+Q14,CMS,claude-haiku-5-5,2,False,Storyblok,Storyblok; Contentful; Sanity; Builder.io; WordPress; HubSpot,Which headless CMS should a marketing team choose?
+Q15,Governance,claude-sonnet-5-5,1,False,Adobe Experience Manager,Adobe Experience Manager; Contentful; WordPress,How do enterprise marketing teams control who can publish changes to the website?
+Q15,Governance,claude-sonnet-5-5,2,False,Adobe Experience Manager,Adobe Experience Manager; Contentful; WordPress,How do enterprise marketing teams control who can publish changes to the website?
+Q15,Governance,claude-haiku-5-5,1,False,Adobe Experience Manager,Adobe Experience Manager; Contentful; WordPress,How do enterprise marketing teams control who can publish changes to the website?
+Q15,Governance,claude-haiku-5-5,2,False,Adobe Experience Manager,Adobe Experience Manager; Contentful; WordPress,How do enterprise marketing teams control who can publish changes to the website?
+Q16,Landing pages,claude-sonnet-5-5,1,True,Framer,Framer; Webflow; Unbounce; Squarespace; Wix,What is the best no-code tool for building a landing page?
+Q16,Landing pages,claude-sonnet-5-5,2,True,Framer,Framer; Webflow; Unbounce; Wix; Squarespace,What is the best no-code tool for building a landing page?
+Q16,Landing pages,claude-haiku-5-5,1,True,Framer,Framer; Webflow; Unbounce,What is the best no-code tool for building a landing page?
+Q16,Landing pages,claude-haiku-5-5,2,True,Webflow,Webflow; Framer; Unbounce; Wix; Squarespace,What is the best no-code tool for building a landing page?
+Q17,Testing,claude-sonnet-5-5,1,False,HubSpot,HubSpot,How can a marketing team personalize website content for different visitors?
+Q17,Testing,claude-sonnet-5-5,2,False,HubSpot,HubSpot; WordPress; Contentful,How can a marketing team personalize website content for different visitors?
+Q17,Testing,claude-haiku-5-5,1,False,HubSpot,HubSpot; Contentful; WordPress,How can a marketing team personalize website content for different visitors?
+Q17,Testing,claude-haiku-5-5,2,False,HubSpot,HubSpot; Contentful; WordPress,How can a marketing team personalize website content for different visitors?
+Q18,Enterprise,claude-sonnet-5-5,1,False,,,What should I look for in a website platform for enterprise security and compliance?
+Q18,Enterprise,claude-sonnet-5-5,2,False,,,What should I look for in a website platform for enterprise security and compliance?
+Q18,Enterprise,claude-haiku-5-5,1,False,,,What should I look for in a website platform for enterprise security and compliance?
+Q18,Enterprise,claude-haiku-5-5,2,False,,,What should I look for in a website platform for enterprise security and compliance?
+Q19,Design,claude-sonnet-5-5,1,True,Webflow,Webflow; Framer; Wix,Which website builder has the best animation and interaction design tools?
+Q19,Design,claude-sonnet-5-5,2,True,Webflow,Webflow; Framer; Wix; Squarespace,Which website builder has the best animation and interaction design tools?
+Q19,Design,claude-haiku-5-5,1,True,Webflow,Webflow; Framer; Wix; Squarespace; WordPress,Which website builder has the best animation and interaction design tools?
+Q19,Design,claude-haiku-5-5,2,True,Webflow,Webflow; Framer; Wix; Squarespace,Which website builder has the best animation and interaction design tools?
+Q20,Build,claude-sonnet-5-5,1,False,,,How can a small marketing team publish website content faster?
+Q20,Build,claude-sonnet-5-5,2,False,,,How can a small marketing team publish website content faster?
+Q20,Build,claude-haiku-5-5,1,True,WordPress,WordPress; Webflow; HubSpot; Contentful,How can a small marketing team publish website content faster?
+Q20,Build,claude-haiku-5-5,2,True,WordPress,WordPress; Webflow; HubSpot; Squarespace,How can a small marketing team publish website content faster?
